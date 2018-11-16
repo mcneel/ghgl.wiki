@@ -11,5 +11,4 @@ GhGL is available on the Yak package server. There are two easy ways to install
 ![](https://github.com/mcneel/ghgl/blob/master/samples/component_screenshot.png)
 
 # Play with the samples
-See the samples page for To get a feel for what can be done with these components, you
-If you just want to play with the components
+See the [Samples Page](https://github.com/mcneel/ghgl/wiki/Samples) to get a feel for what can be done with these components.
