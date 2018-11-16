@@ -1,6 +1,6 @@
 # GhGL - OpenGL Shaders for Grasshopper
 
-GhGL is a set of components for Grasshopper 1 (Currently Windows Only) that allow writing and executing OpenGL shaders in the Rhino viewport with inputs defined by Grasshopper data. The components can be useful for learning to write OpenGL shaders, providing customized display in Rhino that isn't available through the RhinoCommon DisplayPipeline functions, or using pre-canned samples to achieve effects.
+GhGL is a set of components for Grasshopper (Currently Windows Only) that allow writing and executing OpenGL shaders in the Rhino viewport with inputs defined by Grasshopper data
 
 # Installation
 
