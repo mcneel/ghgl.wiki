@@ -2,4 +2,4 @@
 + [[Install|Install]]
 + [[Samples|Samples]]
 + [[Lessons]]
-  1. [[Hello GhGL|Lesson1]]
+  1. [[Hello GhGL|Lesson-1---Hello-GhGL]]
