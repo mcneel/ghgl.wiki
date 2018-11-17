@@ -1,7 +1,7 @@
 The following lessons show how to work with GhGL.
 
 Let's get started:
-1. [[Hello GhGL|Lesson1]]
+1. [[Hello GhGL|Lesson-1---Hello-GhGL]]
 
 
 ### Learning More about OpenGL and Shaders
