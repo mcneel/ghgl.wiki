@@ -1,3 +1,5 @@
+**NOTE**: Currently only available for Windows Rhino
+
 GhGL is available on the Yak package server. There are two ways to install
 1. Run the `TestPackageManager` command in Rhino. Select ghgl from the list and click the install button.
 1. Run one of the sample definitions on the [Samples](https://github.com/mcneel/ghgl/wiki/Samples) page. Grasshopper will notice that you need the ghgl component and ask if you want to install them.
