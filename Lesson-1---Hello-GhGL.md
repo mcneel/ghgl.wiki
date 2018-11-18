@@ -26,7 +26,7 @@ Set the component's draw mode to `GL_TRIANGLES` to display a triangle on the scr
 
 <img src="https://github.com/mcneel/ghgl/blob/master/docs/lesson1/colored_verts.png" width="400">
 
-That's it! Try experimenting by:
+### That's it! Try experimenting by:
 - Setting alpha in one or more of the colors
 - Change the draw more to `GL_LINE_LOOP` or `GL_LINE_LIST` and change the line width
 - Add more than three points to the point component
