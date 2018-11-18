@@ -1,4 +1,3 @@
-# NOT COMPLETE - STILL EARLY DRAFT
 GhGL consists of two components:
 1. **GL Shader** - a general purpose OpenGL shader component
 1. **GL Mesh Shader** - an OpenGL shader component with a mesh input to make it easier to work with meshes
@@ -23,4 +22,11 @@ Also, try changing the glPointSize value as well as the glLineWidth value. Make 
 - https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glLineWidth.xhtml
 
 ### 4 - Set multiple vertex colors
-TODO
+Set the component's draw mode to `GL_TRIANGLES` to display a triangle on the screen. Now adjust the color component to also have three output colors. The component should pick up on this and set each corner of the triangle to a different color with blending of colors in between.
+
+<img src="https://github.com/mcneel/ghgl/blob/master/docs/lesson1/colored_verts.png" width="400">
+
+That's it! Try experimenting by:
+- Setting alpha in one or more of the colors
+- Change the draw more to `GL_LINE_LOOP` or `GL_LINE_LIST` and change the line width
+- Add more than three points to the point component
