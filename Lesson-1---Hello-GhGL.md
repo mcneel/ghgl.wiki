@@ -14,6 +14,6 @@ By default, the component has two inputs labeled **vertex** and **vcolor**. Cust
 
 Create a point component and a color component and wire them to the **vertex** and **vcolor** inputs. For the point component, set the data in the component to **three points** and set the color component to any color. Disable the preview for the point component so the points don't interfere with what the GL Shader component draws. If everything worked, you should see three dots on the screen where the point locations were specified (if you squint hard enough you can see three points in the above image.)
 ### 3 - Adjust how the input is interpreted
-<img src="https://github.com/mcneel/ghgl/blob/master/docs/lesson1/drawmodes.png" width="350">
+<img src="https://github.com/mcneel/ghgl/blob/master/docs/lesson1/drawmodes.PNG" width="400">
 
 Bring up the right click context menu for the component. "SHOW IMAGE"
