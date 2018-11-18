@@ -16,4 +16,11 @@ Create a point component and a color component and wire them to the **vertex** a
 ### 3 - Adjust how the input is interpreted
 <img src="https://github.com/mcneel/ghgl/blob/master/docs/lesson1/drawmodes.PNG" width="400">
 
-Bring up the right click context menu for the component. "SHOW IMAGE"
+The right click context menu lets you set some OpenGL states for drawing. By default, the input was being drawn as `GL_POINTS`draw mode. Change the draw mode to `GL_LINE_LOOP` and then to `GL_TRIANGLES` to see the difference in display for these different modes. This is the mode that is internally passed to the `glDrawArrays` function that occurs under the hood (https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glDrawArrays.xhtml)
+
+Also, try changing the glPointSize value as well as the glLineWidth value. Make sure to have your draw mode set to `GL_POINTS` or `GL_LINE_LOOP` respectively when adjusting these sizes. It is probably obvious what these settings do, but in case you want more information you can learn about glPointSize and glLineWidth at
+- https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glPointSize.xhtml
+- https://www.khronos.org/registry/OpenGL-Refpages/gl4/html/glLineWidth.xhtml
+
+### 4 - Set multiple vertex colors
+TODO
