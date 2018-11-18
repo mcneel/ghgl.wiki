@@ -1,0 +1,1 @@
+TODO - create a colored polyline and edit the code to animate colors along the polyline
