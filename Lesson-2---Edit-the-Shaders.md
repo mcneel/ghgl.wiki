@@ -2,6 +2,7 @@ Let's draw some fancier geometry with a custom set of OpenGL shaders.
 
 ### 1 - Set up a canvas to send curve data to GL Shader component.
 For this lesson, we will be sending points along a curve to a GL Shader to draw the curve a different way. Create a NURBS curve and divide it. Then feed the points along the curve to the GL Shader along with an input color.
+
 <img src="https://github.com/mcneel/ghgl/blob/master/docs/lesson2/lesson2-1.png" width="400">
 
 Here is a [link to the GH definition](https://github.com/mcneel/ghgl/blob/master/docs/lesson2/lesson2-1.gh) for this stage in the lesson if you don't want to start from scratch.
